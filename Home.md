@@ -37,7 +37,7 @@
 | orderAmount | string | 是 | 是 | 订单总额（保留两位小数）| 100.00 |
 | pickupUrl | string | 是 | 是 | 页面跳转通知地址 | |
 | receiveUrl | string | 是 | 是 | 服务端回调通知地址 | |
-| payMethod | integer | 是 | 是 | 支付通道ID | 102 |
+| payChannelId | integer | 是 | 是 | 支付通道ID | 102 |
 | signType | string | 否 | 否 | 签名方式，固定值：MD5 | MD5 |
 | signature | string| 是 | 否 | 请求签名签名 | |
 
@@ -52,13 +52,13 @@
 <?php
     // 参与签名参数
     $data = [
-        'merchantId' => 100001,
-        'merUserId'  => '9878458',
-        'merOrderId' => '2019092315361219709',
-        'orderAmount'=> 1000.00,
-        'pickupUrl'  => '页面跳转通知地址',
-        'receiveUrl' => '服务端回调通知地址',
-        'payMethod'  => 1
+        'merchantId'   => 100001,
+        'merUserId'    => '9878458',
+        'merOrderId'   => '2019092315361219709',
+        'orderAmount'  => 1000.00,
+        'pickupUrl'    => '页面跳转通知地址',
+        'receiveUrl'   => '服务端回调通知地址',
+        'payChannelId' => 1
     ];   
     // 参数排序
     ksort($data);
